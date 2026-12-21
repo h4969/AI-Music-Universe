@@ -1,0 +1,32 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node dependencies
+node_modules/
+Web Frontend/node_modules/
+
+# Generated frontend builds
+dist/
+Web Frontend/dist/
+
+# Local backups
+Web Frontend/src_backup_before_studio_removal/
+
+# Archives
+*.rar
+*.zip
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
