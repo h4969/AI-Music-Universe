@@ -1,0 +1,82 @@
+from django.urls import path
+from .views import LyricsGenerationView,LyricsImprovementView,SongTitleGenerationView,RhymeSuggestionView,GenreMoodRecommendationView,LyricsTranslationView,LyricsSummarizationView,LyricsEmotionAnalysisView,LyricsLanguageDetectionView,LyricsGrammarCheckView,SavedLyricsListCreateView,SavedLyricsDetailView,LyricsSimilarityView,LyricsCreativityEnhancementView,RhymeSchemeAnalysisView,LyricsThemeAnalysisView,SongSavedLyricsView
+
+urlpatterns = [
+    path(
+        'generate/',
+        LyricsGenerationView.as_view(),
+        name='generate-lyrics'
+    ),
+    path(
+    'improve/',
+    LyricsImprovementView.as_view(),
+    name='improve-lyrics'
+),
+    path(
+    'suggest-titles/',
+    SongTitleGenerationView.as_view(),
+    name='suggest-song-titles'
+),
+    path(
+    'suggest-rhymes/',
+    RhymeSuggestionView.as_view(),
+    name='suggest-rhymes'
+),
+    path(
+    'recommend-genre-mood/',
+    GenreMoodRecommendationView.as_view(),
+    name='recommend-genre-mood'
+),
+    path(
+    'translate/',
+    LyricsTranslationView.as_view(),
+    name='translate-lyrics'
+),
+    path(
+    'summarize/',
+    LyricsSummarizationView.as_view(),
+    name='summarize-lyrics'
+),
+    path(
+    'analyze-emotion/',
+    LyricsEmotionAnalysisView.as_view(),
+    name='analyze-lyrics-emotion'
+),
+    path(
+    'detect-language/',
+    LyricsLanguageDetectionView.as_view(),
+    name='detect-lyrics-language'
+),
+    path(
+    'check-grammar/',
+    LyricsGrammarCheckView.as_view(),
+    name='check-lyrics-grammar'
+),
+    path('saved/', SavedLyricsListCreateView.as_view(), name='saved-lyrics'),
+    path('saved/<int:pk>/', SavedLyricsDetailView.as_view(), name='saved-lyrics-detail'),
+    path(
+    'check-similarity/',
+    LyricsSimilarityView.as_view(),
+    name='check-lyrics-similarity'
+),
+    path(
+    'enhance-creativity/',
+    LyricsCreativityEnhancementView.as_view(),
+    name='enhance-lyrics-creativity'
+),
+    path(
+    'analyze-rhyme-scheme/',
+    RhymeSchemeAnalysisView.as_view(),
+    name='analyze-rhyme-scheme'
+),
+    path(
+    'analyze-theme/',
+    LyricsThemeAnalysisView.as_view(),
+    name='analyze-lyrics-theme'
+),
+    path(
+    'song/<int:song_id>/saved/',
+    SongSavedLyricsView.as_view(),
+    name='song-saved-lyrics'
+),
+]
